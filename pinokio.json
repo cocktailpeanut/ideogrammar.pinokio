@@ -1,0 +1,5 @@
+{
+  "title": "Ideogrammar",
+  "description": "A visual Ideogram 4 prompt editor with optional ComfyUI rendering through a local same-origin proxy.",
+  "icon": "icon.svg"
+}
